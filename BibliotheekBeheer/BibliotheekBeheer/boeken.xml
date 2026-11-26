@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Bibliotheek>
+	<Boek>
+		<Id>1</Id>
+		<Titel>Het gouden ei</Titel>
+		<Auteur>Tim Krabbé</Auteur>
+		<Beschikbaar>true</Beschikbaar>
+	</Boek>
+	<Boek>
+		<Id>2</Id>
+		<Titel>De ontdekking van de hemel</Titel>
+		<Auteur>Harry Mulisch</Auteur>
+		<Beschikbaar>false</Beschikbaar>
+	</Boek>
+	<Boek>
+		<Id>3</Id>
+		<Titel>Het diner</Titel>
+		<Auteur>Herman Koch</Auteur>
+		<Beschikbaar>true</Beschikbaar>
+	</Boek>
+	<Boek>
+		<Id>4</Id>
+		<Titel>De helaasheid der dingen</Titel>
+		<Auteur>Dimitri Verhulst</Auteur>
+		<Beschikbaar>true</Beschikbaar>
+	</Boek>
+	<Boek>
+		<Id>5</Id>
+		<Titel>Turks fruit</Titel>
+		<Auteur>Jan Wolkers</Auteur>
+		<Beschikbaar>false</Beschikbaar>
+	</Boek>
+</Bibliotheek>
